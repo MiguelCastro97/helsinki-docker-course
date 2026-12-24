@@ -1,0 +1,1 @@
+docker run -v /Users/miguelcastro/Desktop/study/docker/1_09/service.log:/usr/src/app/text.log devopsdockeruh/simple-web-service
